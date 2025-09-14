@@ -1,0 +1,3 @@
+{
+  "content": "Invoice\\nVendor: Acme Corp\\nVAT ID: DE123456789\\nCustomer VAT: FR12345678901\\nDate: 2025-08-05\\nCurrency: EUR\\nItems:\\n- Description: Laptop | Qty: 2 | Price: 899.99 | Amount: 1799.98\\nSubtotal: 1799.98\\nTax: 0.00\\nTotal: 1799.98\\nInvoice No: INV-TEST1234\\n"
+}
